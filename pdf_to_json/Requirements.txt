@@ -1,0 +1,48 @@
+Requirements
+System
+
+Python 3.9+ (Anaconda recommended)
+
+Spyder IDE (or any IDE of choice)
+
+ Tesseract OCR
+ for scanned PDFs
+
+Python Libraries
+
+Install these using Anaconda Prompt:
+
+pip install pdfplumber
+pip install pymupdf
+pip install pillow
+pip install pytesseract
+
+
+Or with a single line:
+
+pip install pdfplumber pymupdf pillow pytesseract
+
+Optional (for advanced table extraction)
+
+If you want better table recognition:
+
+pip install camelot-py[cv]
+pip install tabula-py
+
+
+(These require Ghostscript and/or Java installed on your system.)
+
+ requirements.txt (ready to save)
+
+You can create a file called requirements.txt in your project folder with the following content:
+
+pdfplumber
+pymupdf
+pillow
+pytesseract
+
+
+Optional (uncomment if needed):
+
+# camelot-py[cv]
+# tabula-py
